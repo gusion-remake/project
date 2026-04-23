@@ -15,5 +15,6 @@ int main(){
 	/*
 	val = signal(SIGUSR1, sig_handler);
 	if(val == -1){}
+	have agun fun the teacher
 	*/
 }
